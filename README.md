@@ -10,7 +10,7 @@ This project demonstrates media engineering patterns used in production video pl
 
 ## Live Demo
 
-- Local: `http://localhost:3000`
+- Local: `https://stream-benchmark-lab-satvik.vercel.app/`
 - Deploy target: Vercel (recommended)
 
 ## Why This Project Stands Out
